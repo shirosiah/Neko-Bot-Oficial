@@ -2,8 +2,8 @@
 
 ¡Bienvenido a la página oficial de **Neko Bot**! Un bot multifunción **100% gratuito** para WhatsApp creado por diversión para animar grupos y chats privados.
 
-* 📢 **Canal Oficial de WhatsApp:** [Unirse al Canal](https://whatsapp.com)
-* 💬 **Grupo Oficial de Comunidad:** [Entrar al Grupo](https://whatsapp.com)
+* 📢 **Canal Oficial de WhatsApp:** [Unirse al Canal](https://whatsapp.com/channel/0029Vb9jT2A2ZjCiBROWie1T)
+* 💬 **Grupo Oficial de Comunidad:** [Entrar al Grupo](https://whatsapp.com/channel/0029Vb9jT2A2ZjCiBROWie1T)
 
 ---
 
