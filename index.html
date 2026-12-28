@@ -8,8 +8,9 @@
 <script>
 // CAMBIA SOLO ESTA LÍNEA cuando Cloudflare te dé un enlace nuevo
 const DESTINO = 'https://forget-snow-scenario-salmon.trycloudflare.com'
-document.getElementById('a').href = DESTINO
-if (!DESTINO.includes('PEGA-AQUI')) location.replace(DESTINO)
+const FINAL = DESTINO.replace(/\/$/, '') + '/' + location.search // conserva el enlace personal (?r=)
+document.getElementById('a').href = FINAL
+if (!DESTINO.includes('PEGA-AQUI')) location.replace(FINAL)
 </script>
 <p style="opacity:.7">🐾 Neko Bot · Creado por Fernando</p>
 </body></html>
